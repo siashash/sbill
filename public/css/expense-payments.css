@@ -1,0 +1,7 @@
+.expense-payment-table .num-col {
+    text-align: right;
+}
+
+.expense-payment-table .remarks-col {
+    min-width: 200px;
+}

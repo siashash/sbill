@@ -1,0 +1,24 @@
+.company-information-table .address-col {
+    min-width: 220px;
+}
+
+.company-information-table .contact-col {
+    min-width: 240px;
+}
+
+.company-information-table .bank-col {
+    min-width: 260px;
+}
+
+.company-information-table .contact-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+}
+
+.company-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}

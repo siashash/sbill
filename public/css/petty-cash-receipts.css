@@ -1,0 +1,7 @@
+.petty-cash-table .num-col {
+    text-align: right;
+}
+
+.petty-cash-table .remarks-col {
+    min-width: 200px;
+}

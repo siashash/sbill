@@ -1,0 +1,14 @@
+create an admin and user register and login page with use of css,js.
+
+Email: siva@sbill.local
+Username: siva
+Password: Mission@123
+
+
+When login sucess goto dashboard. And my menu are Master,Job Card,Service Items,Spare Parts Inventory
+
+i need sub-menu are like the style of main menu (top menu),  all the text input are upper case letters, mobile number should be the number with 10 digits, mfg year 4 digit number. keep vr no is unique. I need separate page for vehicle listing with edit/delete button at page top need search by vrno,mobile number which showed in vehicle sub-menu ie.
+Master
+- Vehicle
+	- Vehicle entry
+	- View

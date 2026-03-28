@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="350" viewBox="0 0 700 350">
+  <rect width="700" height="350" fill="#f7e9a6"/>
+  <g stroke="#2f2f2f" stroke-width="3" fill="none">
+    <rect x="180" y="60" width="340" height="230" rx="60" ry="60"/>
+    <rect x="240" y="95" width="220" height="160" rx="35" ry="35"/>
+    <path d="M240 175 h220"/>
+  </g>
+  <g fill="#2f2f2f">
+    <circle cx="210" cy="60" r="20"/>
+    <circle cx="490" cy="60" r="20"/>
+    <circle cx="210" cy="290" r="20"/>
+    <circle cx="490" cy="290" r="20"/>
+  </g>
+  <text x="20" y="180" font-family="Arial, sans-serif" font-size="16" fill="#2f2f2f" transform="rotate(-90 20,180)">LEFT</text>
+  <text x="680" y="180" font-family="Arial, sans-serif" font-size="16" fill="#2f2f2f" transform="rotate(90 680,180)">RIGHT</text>
+</svg>
